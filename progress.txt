@@ -1,0 +1,46 @@
+- Task initialized: Setting up clipboard to PNG workflow.
+- Directories created on C: drive.
+- PowerShell script and CMD wrapper created.
+- Task Scheduler task registered.
+- Start Menu shortcut with Ctrl+Alt+V hotkey created.
+- Setup complete.
+- Fixed the multi-tab Explorer bug using IWebBrowser2.Visible and Title matching. (COMPLETED)
+- Created a premium 3D logo via AI and integrated it into the app icon. (COMPLETED)
+- Implemented double-click tray icon to open settings. (COMPLETED)
+- Created a one-click installer script (Install.ps1). (COMPLETED)
+- Generated high-impact video showcase script and recording plan. (COMPLETED)
+- V3: Completely rewrote the App into `ClipboardSaverV3` using Native Paste (Ctrl+V Simulation) for guaranteed 100% bug-free multi-tab pasting. (COMPLETED)
+- V3: Improved Context Menu `Paste Here` with intelligent directory fallbacks. (COMPLETED)
+- Built `ClipboardSaver_Installer.exe`, a standalone transparent C# Setup Wizard that completely replaces the PowerShell script. It embeds V3 and registers it in "Add/Remove Programs" for easy uninstallation matching professional app standards. (COMPLETED)
+- Restored V3's System Tray Settings and Onboarding UI correctly. (COMPLETED)
+- V2: Added customizable hotkey UI.
+- V2: Updated both App and PowerShell script for dynamic folder saving.
+- V3: Starting Raycast-like UI redesign and advanced shortcut handling.
+- Comprehensive project review completed (audit, bug analysis, version cleanup plan, landing page plan, Reddit marketing plan).
+- Multi-tab bug root cause identified: Shell.Application iteration returns first HWND match, not active tab.
+- Fix identified: V8 ExplorerPathDetector uses IShellBrowser.QueryActiveShellView() for correct tab detection.
+- Generated video showcase script and recording instructions. (COMPLETED)
+- Generated Product Listing assets (Copy, 16:9 Hero Image). (COMPLETED)
+- Fixed Multi-tab bug: Implemented strict title matching in ExplorerPathDetector to identify active tab in Windows 11. (COMPLETED)
+- Created `Install-ClipboardSaver.ps1` for professional deployment to AppData and startup integration. (COMPLETED)
+- Generated new modern logo (no people) and updated app assets. (COMPLETED)
+- Added 'Left Click' and 'Double Click' handlers to tray icon to open Settings. (COMPLETED)
+- Created `success.html` and `return.html` for the landing page with premium glassmorphism design. (COMPLETED)
+- Configured Vite (`vite.config.js`) for multi-page support. (COMPLETED)
+- Set up `vercel.json` for seamless deployment with clean URLs, zero-config routing. (COMPLETED)
+- Installed and integrated `@vercel/analytics` into the frontend code so you can view visitor metrics in your Vercel Dashboard. (COMPLETED)
+- Deployed the landing page to Vercel! Main URL: https://clipboardsaver-eight.vercel.app (COMPLETED)
+- Replaced GitHub download links with Polar checkout links in index.html (COMPLETED)
+
+- Ready to distribute: ClipboardSaver_Installer.exe is the official distributable setup file. (COMPLETED)
+
+- Built ClipboardSaver_Portable.exe: A lightweight framework-dependent build without the embedded runtime. (COMPLETED)
+
+- V3: Fixed global pasting interference outside of File Explorer. Now seamlessly allows native app passthrough. (COMPLETED)
+
+- Generated minimalistic flat logo and embedded as app.ico in both executables. (COMPLETED)
+
+- Renamed portable version to ClipboardSaver_Standalone.exe to bypass Windows Icon caching. (COMPLETED)
+- Updated Landing Page and Success Page to clarify Polar.sh email delivery and the difference between Portable vs Full Installer. (COMPLETED)
+- Rewrote the Landing Page copy to be more human and aggressive against Windows defaults, aligning with the Reddit marketing language. (COMPLETED)
+- Overhauled Landing Page styling (removed blobs, glassmorphism, and gradients) to match a clean, flat Microsoft UX aesthetic. (COMPLETED)

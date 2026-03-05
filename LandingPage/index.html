@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clipboard Saver | Instant Screenshot PNGs</title>
+  <meta name="description"
+    content="Stop wasting time saving screenshots. One hotkey saves your clipboard as a PNG directly into your active File Explorer folder." />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+  <header class="navbar">
+    <div class="logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+        <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+        <path d="M9 14l2 2 4-4"></path>
+      </svg>
+      Clipboard Saver
+    </div>
+    <a href="https://polar.sh/checkout/polar_c_plk5VjkuKdrq8TSak9zIuRojT609XY35pWlYq3LRS3M" class="btn btn-outline"
+      target="_blank">Download for Windows</a>
+  </header>
+
+  <main>
+    <section class="hero glass">
+      <h1>Why can't you just paste screenshots into folders?</h1>
+      <p class="subtitle">It's crazy that Windows makes you open Paint, click "Save As", and hunt for the right
+        folder.<br /><strong>Clipboard Saver fixes this.</strong> Just press <span class="badge">Ctrl+V</span> in any
+        Explorer window, and your screenshot or text saves exactly where you are.</p>
+      <div class="cta-group">
+        <a href="https://polar.sh/checkout/polar_c_plk5VjkuKdrq8TSak9zIuRojT609XY35pWlYq3LRS3M" class="btn btn-primary"
+          target="_blank">Get Clipboard Saver</a>
+        <p class="requirements">Windows 10/11 • Portable & Full Installer Options</p>
+      </div>
+    </section>
+
+    <section class="problem-solution">
+      <div class="card problem">
+        <div class="card-header">
+          <span class="icon red">✕</span>
+          <h3>Windows default: Pure torture</h3>
+        </div>
+        <ul class="steps-list">
+          <li>1. Press <code>Win+Shift+S</code> to clip.</li>
+          <li>2. Open an image editor like Paint or a new text file.</li>
+          <li>3. Paste the image/text.</li>
+          <li>4. Click "Save As...".</li>
+          <li>5. Manually hunt for the folder you were literally just looking at.</li>
+          <li>6. Type a filename.</li>
+          <li>7. Finally click Save.</li>
+        </ul>
+      </div>
+
+      <div class="card solution">
+        <div class="card-header">
+          <span class="icon green">✓</span>
+          <h3>How it should have been:</h3>
+        </div>
+        <ul class="steps-list">
+          <li>1. Press <code>Win+Shift+S</code> to clip.</li>
+          <li class="highlight">2. Open any folder and just hit <code>Ctrl+V</code>. Done.</li>
+        </ul>
+        <p class="solution-note">Seriously, why didn't a 3 trillion dollar company think of this?</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>Built to fix a stupid problem</h2>
+      <div class="features-grid">
+        <div class="feature-card glass">
+          <h3>⚡ It just works</h3>
+          <p>You hit your hotkey and the file is there immediately. No popups asking you where to save it.</p>
+        </div>
+        <div class="feature-card glass">
+          <h3>📂 It reads your mind (and your tabs)</h3>
+          <p>We read your active Windows 11 tab. It saves exactly to the folder you're actually looking at, not some
+            random default folder.</p>
+        </div>
+        <div class="feature-card glass">
+          <h3>🧠 Smart Passthrough</h3>
+          <p>If you're typing right now, Ctrl+V pastes normally. We only do the magic file drop when you're looking at a
+            folder.</p>
+        </div>
+        <div class="feature-card glass">
+          <h3>🚀 Flexible Installation</h3>
+          <p>Choose the lightweight portable version if you have .NET installed, or use our full installer for a
+            guaranteed complete setup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq glass">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h4>How do I download the app after purchase?</h4>
+        <p>After checkout, check your inbox. You will receive an email from <strong>Polar.sh</strong> with your secure
+          download links. We provide two options: a <strong>Portable version</strong> (lightweight, recommended if you
+          have .NET) and a <strong>Full Installer</strong> (use this if the portable version doesn't work for you).</p>
+      </div>
+      <div class="faq-item">
+        <h4>Does this replace my Ctrl+V everywhere?</h4>
+        <p>No! Clipboard Saver uses strict validation. If you're using Word or a browser, it lets Windows handle the
+          paste normally. It only saves a file if you have an image or text copied AND you are currently focused on a
+          File Explorer window.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h4>What if I'm not in a specific folder?</h4>
+        <p>You can set a "Fallback Folder" in the Settings (like your Desktop or a general Screenshots folder). If you
+          trigger the hotkey outside of Explorer, it dumps the file there instead.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by <a href="https://yasine.net" target="_blank">OXINOS</a></p>
+    <p>Open Source on <a href="https://github.com/OXINOS/ClipboardSaver" target="_blank">GitHub</a></p>
+  </footer>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>

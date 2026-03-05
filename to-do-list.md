@@ -1,0 +1,28 @@
+# Clipboard Saver Tasks
+
+- [x] Create detailed implementation plan for repo-inspired features <!-- id: 0 -->
+- [x] Implement Shell Context Menu integration (Right-click -> Paste here) <!-- id: 1 -->
+- [x] Add support for pasting text as `.txt` files <!-- id: 2 -->
+- [x] Implement intelligent format detection <!-- id: 3 -->
+- [x] Fix File Explorer multi-tab path detection bug <!-- id: 4 -->
+- [x] Add custom filename template engine <!-- id: 5 -->
+- [x] Create a "Quick Rename" optional popup after saving <!-- id: 6 -->
+- [x] Create video showcase script and recording plan <!-- id: 7 -->
+- [x] Generate product listing text and store images <!-- id: 8 -->
+- [x] Fix multi-tab bug with secondary title validation <!-- id: 9 -->
+- [x] Create PowerShell installer script <!-- id: 10 -->
+- [x] Generate modern app logo (no people) <!-- id: 11 -->
+- [x] Implement tray icon double-click to open settings <!-- id: 12 -->
+- [x] Create Success and Return URL pages for landing page <!-- id: 13 -->
+- [x] Create ClipboardSaverV3 with Native Paste Drops logic in a new directory <!-- id: 14 -->
+- [x] Build standalone C# Windows Forms installation wizard (.exe) <!-- id: 15 -->
+- [x] Implement Uninstaller logic via Control Panel / Add Remove Programs <!-- id: 16 -->
+- [x] Add Vercel deploy configuration (clean URLs) <!-- id: 17 -->
+- [x] Build a lightweight Portable Framework-Dependent Executable <!-- id: 18 -->
+- [x] Generate minimal brand logo and embed as executable icons <!-- id: 19 -->
+- [x] Integrate Vercel web analytics <!-- id: 15 -->
+- [x] Deploy landing page to Vercel (Production) <!-- id: 16 -->
+- [x] Update download buttons with Polar checkout link <!-- id: 17 -->
+- [x] Add Polar.sh email instructions and clarify Portable vs Full options on pages <!-- id: 20 -->
+- [x] Rewrite Landing Page to be less corporate and more human, matching Reddit tone <!-- id: 21 -->
+- [x] Apply minimalist Microsoft UI styling (remove gradients/over-design) to Landing Page <!-- id: 22 -->
