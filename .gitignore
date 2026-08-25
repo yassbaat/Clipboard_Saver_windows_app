@@ -15,7 +15,7 @@ node_modules/
 *.obj
 
 # Nested standalone repo (own .git, V1/V2 source + ~949MB of bin/obj) - never stage from the parent repo
-/ClipboardSaver/
+/ClipboardSaver
 
 # Visual Studio per-user project settings
 *.user
