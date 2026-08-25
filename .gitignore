@@ -13,3 +13,33 @@ node_modules/
 *.msi
 *.mp4
 *.obj
+
+# Nested standalone repo (own .git, V1/V2 source + ~949MB of bin/obj) - never stage from the parent repo
+/ClipboardSaver/
+
+# Visual Studio per-user project settings
+*.user
+
+# Captured MSBuild / publish console logs
+build_err*.txt
+pub_err*.txt
+err_*.txt
+*.log
+
+# App-generated timestamped clipboard output (see ClipboardSaverV3/AppContext.cs:192)
+screenshot_*.png
+# ...except this one, cited as a listing asset in saas_submission_requirements.json
+!screenshot_20260305_231039.png
+
+# Windows / editor cruft
+Thumbs.db
+desktop.ini
+*.lnk
+*.suo
+
+# Additional archive / package formats
+*.msix
+*.msixbundle
+*.appx
+*.7z
+*.iso

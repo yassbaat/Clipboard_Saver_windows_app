@@ -44,3 +44,6 @@
 - Updated Landing Page and Success Page to clarify Polar.sh email delivery and the difference between Portable vs Full Installer. (COMPLETED)
 - Rewrote the Landing Page copy to be more human and aggressive against Windows defaults, aligning with the Reddit marketing language. (COMPLETED)
 - Overhauled Landing Page styling (removed blobs, glassmorphism, and gradients) to match a clean, flat Microsoft UX aesthetic. (COMPLETED)
+- Initialized Git repository, added `.gitignore` to exclude large binaries, and pushed source code to GitHub. (COMPLETED)
+- Updated all GitHub links on the landing and success pages to point to the correct repository (yassbaat/Clipboard_Saver_windows_app). (COMPLETED)
+- Switched the Polar checkout link to the official `buy.polar.sh` URL to prevent premature redirects to the success page. (COMPLETED)

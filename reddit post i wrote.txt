@@ -1,0 +1,11 @@
+I think it's crazy that you can't paste screenshots you take OR copied text directly into Windows Explorer folders.
+
+i don't get why i have to take a screenshot, open it, click save as, and then look for the folder where i want to put it.
+same thing with copied text notes, i have to create a new text file, open it, paste the text, save it and rename it.
+
+Why can't I just take the screenshot or text and just paste it normally into the open folder? WHY WINDOWS?!
+didn't anyone at Microsoft think of this?
+
+I had to download an opensource app called Clipboard Saver , found this on the web and it solves this exact annoying issue.
+
+Crazy how a 3 trillion dollar company can't figure out something this basic in terms of simple user experience.

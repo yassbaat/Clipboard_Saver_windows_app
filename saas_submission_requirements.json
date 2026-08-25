@@ -1,0 +1,48 @@
+﻿{
+  "productName": "Clipboard Saver",
+  "tagline": "Paste once to save screenshots or text directly into your current folder.",
+  "shortDescription": "Clipboard Saver is a lightweight Windows tray app that saves clipboard images or text as files in your active File Explorer folder with one hotkey—no Save As dialog.",
+  "longDescription": "Clipboard Saver fixes a frustrating Windows workflow: capturing a screenshot or copying text, opening an editor, clicking Save As, and hunting for the right folder. It runs quietly in the system tray and lets you save whatever is in your clipboard directly into the folder you are already looking at in File Explorer. Take a clip with Win+Shift+S, switch to your target folder, and press your hotkey. The file appears instantly, with no extra windows or friction.\n\nUnder the hood, Clipboard Saver detects your active File Explorer window (including Windows 11 tabs) so files land in the exact folder you are viewing. It supports both image and text clipboard content, saving images as timestamped PNGs and text as .txt files. Smart passthrough ensures normal pasting still works in apps like Word or browsers, and the save action only triggers when you are focused on File Explorer with valid clipboard content. You can also set a fallback folder for cases when you trigger the hotkey outside Explorer. A right-click shell option (“Paste Clipboard Here”) adds a native-feeling workflow on top of the hotkey.\n\nClipboard Saver is built for developers, designers, students, and anyone who takes a lot of screenshots or needs to capture snippets fast. It is lightweight, minimal, and focused on one job. You can choose a portable build (recommended if .NET is already installed) or a full installer for a complete setup. The project is open source on GitHub, and the landing page purchase flow is handled via Polar for quick checkout and delivery.",
+  "websiteURL": "https://github.com/yassbaat/Clipboard_Saver_windows_app",
+  "registrationURL": "https://buy.polar.sh/polar_cl_hlOT6b3WdNl3hK90oV45XyUmfpDLK548aAtuM1DaqBH",
+  "categories": [
+    "Productivity",
+    "Utilities",
+    "Windows",
+    "Developer Tools"
+  ],
+  "tags": "clipboard, screenshot, png, text-to-file, file explorer, hotkey, windows utility, productivity, automation",
+  "features": [
+    "Save clipboard images as PNGs directly into the active File Explorer folder",
+    "Save copied text snippets as .txt files with the same one-step flow",
+    "Windows 11 tab-aware folder detection for accurate saves",
+    "Smart passthrough so normal Ctrl+V still works outside Explorer",
+    "Optional fallback folder when no Explorer window is focused",
+    "Right-click shell menu: Paste Clipboard Here",
+    "Lightweight tray app with customizable hotkeys",
+    "Portable build or full installer options"
+  ],
+  "pricingModel": "Paid download (one-time purchase) via Polar; no subscription mentioned.",
+  "logoImage": "ClipboardSaver/app_logo.png",
+  "screenshotImages": [
+    "screenshot_20260305_231039.png",
+    "reddit post image.png",
+    "Clipboard Saver App Store"
+  ],
+  "bannerImage": "Clipboard Saver Hero No People.png",
+  "socialLinks": {
+    "github": "https://github.com/yassbaat/Clipboard_Saver_windows_app"
+  },
+  "companyInfo": {
+    "companyName": "OXINOS"
+  },
+  "targetAudience": "Developers, designers, students, technical writers, QA testers, and Windows power users who capture lots of screenshots or text snippets.",
+  "useCases": [
+    "Save UI or bug-report screenshots directly into project folders",
+    "Organize design assets quickly without opening an editor",
+    "Capture documentation images and drop them into /assets",
+    "Save code snippets or notes as .txt files in one step",
+    "Streamline screenshot workflows on Windows 10/11"
+  ],
+  "seoKeywords": "save screenshots faster, paste clipboard to folder, skip save as dialog, windows screenshot utility"
+}

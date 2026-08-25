@@ -29,7 +29,7 @@ Whether you are a developer documenting PRs, a designer organizing assets, or a 
 Clipboard, Screenshot, PNG, Productivity, Windows Utility, Save As, Snipping Tool, Auto-save, File Explorer, Automation.
 
 ## Pricing
-Free & Open Source.
+Get Clipboard Saver: [Buy on Polar.sh](https://buy.polar.sh/polar_cl_hlOT6b3WdNl3hK90oV45XyUmfpDLK548aAtuM1DaqBH)
 
 ## Release Notes (v2.0)
 - NEW: Windows 11 Multi-tab support fix.

@@ -26,3 +26,6 @@
 - [x] Add Polar.sh email instructions and clarify Portable vs Full options on pages <!-- id: 20 -->
 - [x] Rewrite Landing Page to be less corporate and more human, matching Reddit tone <!-- id: 21 -->
 - [x] Apply minimalist Microsoft UI styling (remove gradients/over-design) to Landing Page <!-- id: 22 -->
+- [x] Initiate new Git repository and push source code to GitHub <!-- id: 23 -->
+- [x] Update GitHub links on landing and success pages to match the new repository <!-- id: 24 -->
+- [x] Update Polar checkout link to the correct public `buy.polar.sh` URL <!-- id: 25 -->
